@@ -166,4 +166,4 @@ it will print :
 </html>
 ```
 
-For any code assistance, you can send a mail to _info.webfirm@gmail.com_, we will post the corresponding code in the wiki.
+For any code assistance, you can send a mail to _info.webfirm@gmail.com_, we will post the corresponding code in the wiki. In our later release we will add ajax support in this framework.
