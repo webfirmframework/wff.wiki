@@ -1,4 +1,4 @@
-Add the following code in your pom.xml file.
+Add the following code in your _pom.xml_ file.
 ```
 <repositories>
     <repository>
