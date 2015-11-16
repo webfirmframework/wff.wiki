@@ -34,7 +34,7 @@ public class CssFileSample1 extends CssFile {
 
     @Override
     public String toString() {
-        return "CssFileSample2";
+        return "CssFileSample1";
     }
 }
 ```
