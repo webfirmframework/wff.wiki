@@ -1,4 +1,4 @@
 You may add the following in your Gradle/Grails file.
 ```
-compile 'com.webfirmframework:wffweb:1.0.0-alpha-4'
+compile 'com.webfirmframework:wffweb:1.0.0-beta-2'
 ```
