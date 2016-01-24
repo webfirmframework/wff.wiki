@@ -1,4 +1,4 @@
-Refer [wffweb-javadoc](https://wffweb-javadoc.appspot.com/)
+Refer [wffweb-javadoc](https://webfirmframework.github.io/wffweb/wffweb-javadoc)
 
 Feel free to write us @ webfirminfo@gmail.com for any assistance. 
 
