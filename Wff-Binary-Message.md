@@ -22,6 +22,8 @@ If the value bytes is an array of values then each value is prepended with lengt
 
 Here, _total value length bytes_ = sum of (_value length bytes_ + _value bytes_ + _value length bytes_ + _value bytes_) no. of bytes.And, _A_ is represented as the extra identifier byte which represents the value as an array. The _total value length bytes_ doesn't include the length of _A_ (i.e. 1).
 
+###### WffBinaryMessageUtil sample usage :-
 Code samples of `com.webfirmframework.wffweb.util.WffBinaryMessageUtil` is given in [this link](https://gist.github.com/webfirmframework/57c971cfdc211c50296e454f8317e387#file-wffbinarymessageusage-java).
+
 
 We will soon implement wff binary message algorithm in other languages like javascript, objective-c etc... Or, if you want us to immediately implement this algorithm in any other languages, [please create a ticket for it](https://github.com/webfirmframework/wff/issues/new).
