@@ -1,4 +1,4 @@
-Anybody can contribute and donate to webfirmframework.
+Anybody can contribute and donate to webfirmframework. We like webfirmframework to be an effort of wff contributors and wff donors.
 
 #### How to become a Wff Contributor
 
