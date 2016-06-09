@@ -3,8 +3,8 @@ Anybody can contribute and donate to webfirmframework. We accept contributions i
 We are planing to implement many features like ajax support to client-server synch, generate javascript code by Java code and to synch with server etc... but now we are facing additional expenses, if you would like to donate us anything it will greatly help us to put dedicated effort on this project.If you would like to donate us, please [create a ticket with _donation_ label for it](https://github.com/webfirmframework/wff/issues) saying that "_I would like to donate $xxx_" and also explain if you are donating it for any specific feature/bug in the ticket, we will add a donate feature in this page. Once we received the donation we will include the donor name, total donations (if donated multiple times) and the corresponding ticket numbers in _Wff Donators_ section of this page.
 
 ### Wff Contributors
-Currently there are no contributors
+Currently, there are no contributors
 
 ### Wff Donators
-Currently there are no donators
+Currently, there are no donators
 
