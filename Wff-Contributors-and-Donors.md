@@ -8,5 +8,5 @@ We are planing to implement many features like ajax support to client-server syn
 Currently, there are no contributors
 
 ### Wff Donors
-Currently, there are no donators
+Currently, there are no donors
 
