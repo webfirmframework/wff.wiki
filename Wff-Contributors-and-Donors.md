@@ -5,8 +5,8 @@ We are planing to implement many features like ajax support to client-server syn
 (_Note : as it is a core level framework we cannot implement features which compromise performance of this framework but we can give a way to implement those features by providing some overridden method or some other ways._)
 
 ### Wff Contributors
-Currently, there are no contributors
+Currently, there are no contributors.
 
 ### Wff Donors
-Currently, there are no donors
+Currently, there are no donors.
 
