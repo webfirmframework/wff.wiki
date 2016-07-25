@@ -35,6 +35,18 @@ compile 'com.webfirmframework:wffweb:1.1.3'
     </dependency>
 </dependencies>
 ```
+##### To automatically resolve with the latest version
+
+```
+<dependencies>
+    <dependency>
+        <groupId>com.webfirmframework</groupId>
+        <artifactId>wffweb</artifactId>
+        <version>RELEASE</version>
+    </dependency>
+</dependencies>
+```
+
 
 ### Scala SBT
 ```
