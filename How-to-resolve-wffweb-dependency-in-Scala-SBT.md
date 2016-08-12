@@ -1,4 +1,4 @@
 You may add the following in your _Scala SBT_ file.
 ```
-libraryDependencies += "com.webfirmframework" % "wffweb" % "1.1.3"
+libraryDependencies += "com.webfirmframework" % "wffweb" % "1.1.4"
 ```
