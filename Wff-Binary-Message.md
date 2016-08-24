@@ -8,6 +8,10 @@ We will be using wff binary message wherever possible in wffweb framework, eg a 
 3. Wff Binary Message size is lower than BSON bytes. Eg:- The minimal length of BSON bytes for `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 157 but for the same data, wff message size is 79 bytes.
 4. decoding and encoding is faster than JSON and BSON.
 
+#### Wff Binary Message Known Disadvantages
+1. The message data is not human readable as it's raw bytes so it will be less convenient for debug purpose.
+2. Each byte in wff binary message is tightly formed so any change in the wff binary message bytes could cause unexpected result while decoding.
+
 
 ### The wff binary message is composed as follows :- 
 
