@@ -2,7 +2,13 @@ Wff binary message is a message format which can hold binary data. Unlike in bso
 
 We will be using wff binary message wherever possible in wffweb framework, eg a chat feature may need to transfer data across networks and clients.
 
-The wff binary message is composed as follows :- 
+#### Wff Binary Message Advantages
+1. Unlike JSON, Wff Binary Message can hold raw binary data in name and values.
+2. Wff Binary Message size is lower than JSON bytes. Eg:- The minimal length of json string `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 101 but for the same data wff message size is 79 bytes.
+3. Wff Binary Message size is lower than BSON bytes. Eg:- The minimal length of BSON bytes for `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 157 but for the same data wff message size is 79 bytes.
+4. decoding and encoding is faster than JSON and BSON.
+
+### The wff binary message is composed as follows :- 
 
 The first byte represents the maximum number of bytes for name length bytes. The second byte represents the maximum number of bytes for the value length bytes. The remaining bytes represent the name-values pairs.
 
