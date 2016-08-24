@@ -1,12 +1,13 @@
-Wff binary message is a message format which can hold binary data. Unlike in bson/json, wff binary message is a collection of name-values pairs where both name and values can be binary data and it can also have duplicate names. It's implemented in `com.webfirmframework.wffweb.util.WffBinaryMessageUtil`. The length of wff binary message is less than that of a bson bytes. And encoding and decoding of wff binary message is many times faster than bson format. It is proved in `com.webfirmframework.wffweb.util.WffBinaryMessageUtilTest` test case. We have a made a major improvement in the algorithm and its implementation, it will be available since wffweb-1.1.5.
+Wff binary message is a message format which can hold binary data. Unlike in bson/json, wff binary message is a collection of name-values pairs where both name and values can be binary data and it can also have duplicate names. It's implemented in `com.webfirmframework.wffweb.util.WffBinaryMessageUtil`. The length of wff binary message is less than that of a JSON/BSON bytes, it's indeed valuable when a large amount of data needs to be processed / sent over network. And encoding and decoding of wff binary message is many times faster than JSON/BSON bytes. It is proved in `com.webfirmframework.wffweb.util.WffBinaryMessageUtilTest` test case. We have a made a major improvement in the algorithm and its implementation, it will be available since wffweb-1.1.5.
 
 We will be using wff binary message wherever possible in wffweb framework, eg a chat feature may need to transfer data across networks and clients.
 
 #### Wff Binary Message Advantages
 1. Unlike JSON, Wff Binary Message can hold raw binary data in name and values.
-2. Wff Binary Message size is lower than JSON bytes. Eg:- The minimal length of json string `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 101 but for the same data wff message size is 79 bytes.
-3. Wff Binary Message size is lower than BSON bytes. Eg:- The minimal length of BSON bytes for `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 157 but for the same data wff message size is 79 bytes.
+2. Wff Binary Message size is lower than JSON bytes. Eg:- The minimal length of json string `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 101 but for the same data, wff message size is 79 bytes.
+3. Wff Binary Message size is lower than BSON bytes. Eg:- The minimal length of BSON bytes for `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 157 but for the same data, wff message size is 79 bytes.
 4. decoding and encoding is faster than JSON and BSON.
+
 
 ### The wff binary message is composed as follows :- 
 
