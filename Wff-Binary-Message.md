@@ -37,4 +37,4 @@ Here, _total values length bytes_ = sum of (_value length bytes_ + _value bytes_
 Code samples of `com.webfirmframework.wffweb.util.WffBinaryMessageUtil` is given in [this link](https://gist.github.com/webfirmframework/57c971cfdc211c50296e454f8317e387#file-wffbinarymessageusage-java).
 
 
-We will soon implement wff binary message algorithm in other languages like javascript, objective-c etc... Or, if you want us to immediately implement this algorithm in any other languages, [please create a ticket for it](https://github.com/webfirmframework/wff/issues/new).
+We will soon implement wff binary message algorithm in other languages like javascript ([it's implemented and will be available in 2.x.x version](https://github.com/webfirmframework/wff/blob/develop/wffweb/src/main/resources/com/webfirmframework/wffweb/page/js/wffBMUtil.js)), objective-c etc... Or, if you want us to immediately implement this algorithm in any other languages, [please create a ticket for it](https://github.com/webfirmframework/wff/issues/new).
