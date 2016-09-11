@@ -3,3 +3,5 @@ We offer free technical support if you are using this framework for building you
 Technical support can be requested to _**tech-support@webfirmframework.com**_
 
 If you are not able to keep a [powered by wffweb](https://webfirmframework.github.io/) link in your website then you can [create a ticket](https://github.com/webfirmframework/wff/issues) for your specific requirement we will solve your issue as early as possible.
+
+Coming soon dedicated 27x7 technical support.
