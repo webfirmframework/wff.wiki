@@ -1,6 +1,7 @@
 ### Released versions :
 
-* wffweb-2.0.0-beta-1
+* wffweb-2.0.0
+* wffweb-2.0.0-beta-1 (not production ready)
 * wffweb-1.2.0-SNAPSHOT
 * wffweb-1.1.5
 * wffweb-1.1.4
