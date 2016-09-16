@@ -1,5 +1,5 @@
 You can add the following line in your _ivy.xml_ file to resolve dependency.
 
 ```
-<dependency org="com.webfirmframework" name="wffweb" rev="1.1.4" />
+<dependency org="com.webfirmframework" name="wffweb" rev="2.0.0" />
 ```
