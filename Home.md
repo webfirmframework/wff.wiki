@@ -1,10 +1,9 @@
 # Web Firm Framework
 ######module : wffweb
-wffweb is one of the modules of webfirmframework, [read more...](https://webfirmframework.github.io/)
+wffweb is one of the modules of webfirmframework, is a light weight java framework which can be run on any [low cost low memory servers](http://www.mochasupport.com/aff/idevaffiliate.php?id=6128&url=240), [read more...](https://webfirmframework.github.io/)
 
-This is a light weight framework which can be run on any [low cost low memory servers](http://www.mochasupport.com/aff/idevaffiliate.php?id=6128&url=240).
 
-### [wffweb-2.0.0 is released, want to know what's new in it?](https://www.youtube.com/watch?v=UWoNliHOy6A)
+#### [check out wffweb-2.x.x main features?](https://www.youtube.com/watch?v=UWoNliHOy6A)
 ##### [check out wffweb-2.x.x sample project](https://github.com/webfirmframework/tomcat-8-wffweb-demo-apps)
 The below wff java code 
 ```
@@ -27,4 +26,4 @@ will generate
  </body>
 </html>
 ```
-[Check out this online tool provided in webfirmframework.com](http://webfirmframework.com)
+[Check out how to convert html to wff java code](https://www.youtube.com/watch?v=iM3L2X1jQww)
