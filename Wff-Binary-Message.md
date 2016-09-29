@@ -1,12 +1,14 @@
-Wff binary message is a message format which can hold binary data. Unlike in bson/json, wff binary message is a collection of name-values pairs where both name and values can be binary data and it can also have duplicate names. It's implemented in `com.webfirmframework.wffweb.util.WffBinaryMessageUtil`. The length of wff binary message is less than that of a JSON/BSON bytes, it's indeed valuable when a large amount of data needs to be processed / sent over network. And encoding and decoding of wff binary message is many times faster than JSON/BSON bytes. It is proved in `com.webfirmframework.wffweb.util.WffBinaryMessageUtilTest` test case. We have a made a major improvement in the algorithm and its implementation, it will be available since wffweb-1.1.5.
+Wff binary message is a message format which can hold binary data. Unlike in bson/json, wff binary message is a collection of name-values pairs where both name and values can be binary data and it can also have duplicate names. It's implemented in `com.webfirmframework.wffweb.util.WffBinaryMessageUtil`. The length of wff binary message is less than that of a JSON/BSON bytes, it's indeed valuable when a large amount of data needs to be processed / sent over network. And encoding and decoding of wff binary message is many times faster than JSON/BSON bytes. It is proved in `com.webfirmframework.wffweb.util.WffBinaryMessageUtilTest` test case. We have a made a major improvement in the algorithm and its implementation, it is available since **wffweb-1.1.5**.
 
-We will be using wff binary message wherever possible in wffweb framework, eg a chat feature may need to transfer data across networks and clients.
+wff binary message is used for server client bi-directional communication since [**wffweb-2.0.0**](https://webfirmframework.github.io/developers-guide/get-started.html), it may be used to transfer data across networks and clients where fast delivery and processing is required.
 
 #### Wff Binary Message Advantages
 1. Unlike JSON, Wff Binary Message can hold raw binary data in name and values.
 2. Wff Binary Message size is lower than JSON bytes. Eg:- The minimal length of json string `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 101 but for the same data, wff message size is 79 bytes.
 3. Wff Binary Message size is lower than BSON bytes. Eg:- The minimal length of BSON bytes for `{"name1":["value1","value2","value3","value4","value5","value6","value7","value8","value9","valu10"]}` is 157 but for the same data, wff message size is 79 bytes.
 4. decoding and encoding is faster than JSON and BSON.
+
+The message size is valuable when there are large number of messages or a large message to transfer across networks. This is one of the reasons why [**wffweb-2.x.x**](https://webfirmframework.github.io/developers-guide/get-started.html) gives high performance for UI updates.
 
 #### Wff Binary Message Known Disadvantages
 1. The message data is not human readable as it's raw bytes so it will be less convenient for debug purpose.
@@ -37,4 +39,4 @@ Here, _total values length bytes_ = sum of (_value length bytes_ + _value bytes_
 Code samples of `com.webfirmframework.wffweb.util.WffBinaryMessageUtil` is given in [this link](https://gist.github.com/webfirmframework/57c971cfdc211c50296e454f8317e387#file-wffbinarymessageusage-java).
 
 
-We will soon implement wff binary message algorithm in other languages like javascript ([it's implemented and will be available in 2.x.x version](https://github.com/webfirmframework/wff/blob/master/wffweb/src/main/resources/com/webfirmframework/wffweb/server/page/js/wffBMUtil.js)), objective-c etc... Or, if you want us to immediately implement this algorithm in any other languages, [please create a ticket for it](https://github.com/webfirmframework/wff/issues/new).
+We will soon implement wff binary message algorithm in other languages like javascript ([it's implemented and available in 2.x.x version](https://github.com/webfirmframework/wff/blob/master/wffweb/src/main/resources/com/webfirmframework/wffweb/server/page/js/wffBMUtil.js)), objective-c etc... Or, if you want us to immediately implement this algorithm in any other languages, [please create a ticket for it](https://github.com/webfirmframework/wff/issues/new).
