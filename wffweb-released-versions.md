@@ -1,5 +1,7 @@
 ### Released versions :
 
+* wffweb-2.0.3 (includes major bug fixes)
+* wffweb-2.0.2
 * wffweb-2.0.1
 * wffweb-2.0.1 (support for IE)
 * wffweb-2.0.0
