@@ -5,6 +5,8 @@ wffweb is one of the modules of webfirmframework, is a light weight java framewo
 
 #### [check out wffweb-2.x.x main features?](https://www.youtube.com/watch?v=UWoNliHOy6A)
 ##### [check out wffweb-2.x.x sample project](https://github.com/webfirmframework/tomcat-8-wffweb-demo-apps)
+##### check out this demo app deployed at [https://wffweb.herokuapp.com](https://wffweb.herokuapp.com)
+
 The below wff java code 
 ```
 Html html = new Html(null) {{
