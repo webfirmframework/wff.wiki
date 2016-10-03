@@ -1,6 +1,6 @@
 Wff binary message is a message format which can hold binary data. Unlike in bson/json, wff binary message is a collection of name-values pairs where both name and values can be binary data and it can also have duplicate names. It's implemented in `com.webfirmframework.wffweb.util.WffBinaryMessageUtil`. The length of wff binary message is less than that of a JSON/BSON bytes, it's indeed valuable when a large amount of data needs to be processed / sent over network. And encoding and decoding of wff binary message is many times faster than JSON/BSON bytes. It is proved in `com.webfirmframework.wffweb.util.WffBinaryMessageUtilTest` test case. We have a made a major improvement in the algorithm and its implementation, it is available since **wffweb-1.1.5**.
 
-wff binary message is used for server client bi-directional communication since [**wffweb-2.0.0**](https://webfirmframework.github.io/developers-guide/get-started.html), it may be used to transfer data across networks and clients where fast delivery and processing is required.
+Since [**wffweb-2.0.0**](https://webfirmframework.github.io/developers-guide/get-started.html), wff binary message is used as an application protocol in server client bi-directional communication. It may be used to transfer data across networks and clients where fast delivery and processing is required.
 
 #### Wff Binary Message Advantages
 1. Unlike JSON, Wff Binary Message can hold raw binary data in name and values.
