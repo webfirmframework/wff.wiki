@@ -1,0 +1,2 @@
+### API for mobile platforms
+API for Android, iOS, Fire OS, Windows mobile platform. Once an app is build with this API all changes can be made from wffweb and no need to modify / rebuild / redeploy the mobile app. Just develop wffweb app for different screen sizes, that's all. This can avoid additional effort on mobile app development. The mobile app will provide the same performance that a native mobile app can provide.
