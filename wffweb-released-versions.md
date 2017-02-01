@@ -1,7 +1,6 @@
 ### Released versions :
 
-* wffweb-2.1.5
-Major thread safety improvements
+* wffweb-2.1.5 (Major thread safety improvements)
 * wffweb-2.1.4
 * wffweb-2.1.3
 * wffweb-2.1.2
