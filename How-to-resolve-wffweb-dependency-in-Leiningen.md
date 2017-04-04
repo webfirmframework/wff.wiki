@@ -1,4 +1,4 @@
 You may add the following in your _Leiningen_.
 ```
-[com.webfirmframework/wffweb "2.1.5"]
+[com.webfirmframework/wffweb "2.1.6"]
 ```
