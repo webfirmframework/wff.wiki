@@ -1,5 +1,7 @@
 ### Released versions :
-* wffweb-2.1.6 (implementation of [TagRepository concept](https://github.com/webfirmframework/wff/wiki/8.-TagRepository), performance improvements & less memory consumption improvements)
+* wffweb-2.1.8 (implementation of [TagRepository concept](https://github.com/webfirmframework/wff/wiki/8.-TagRepository), performance improvements & less memory consumption improvements)
+* wffweb-2.1.7
+* wffweb-2.1.6
 * wffweb-2.1.5 (Major thread safety improvements)
 * wffweb-2.1.4
 * wffweb-2.1.3
