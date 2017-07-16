@@ -1,28 +1,28 @@
 ### Apache Buildr
 ```
-'com.webfirmframework:wffweb:jar:2.1.9'
+'com.webfirmframework:wffweb:jar:2.1.10'
 ```
 
 ### Gradle Grails
 ```
-compile 'com.webfirmframework:wffweb:2.1.9'
+compile 'com.webfirmframework:wffweb:2.1.10'
 ```
 
 ### Groovy Grape
 ```
 @Grapes( 
-@Grab(group='com.webfirmframework', module='wffweb', version='2.1.9') 
+@Grab(group='com.webfirmframework', module='wffweb', version='2.1.10') 
 )
 ```
 
 ### ivy
 ```
-<dependency org="com.webfirmframework" name="wffweb" rev="2.1.9" />
+<dependency org="com.webfirmframework" name="wffweb" rev="2.1.10" />
 ```
 
 ### Leiningen
 ```
-[com.webfirmframework/wffweb "2.1.9"]
+[com.webfirmframework/wffweb "2.1.10"]
 ```
 
 ### maven
@@ -31,7 +31,7 @@ compile 'com.webfirmframework:wffweb:2.1.9'
     <dependency>
         <groupId>com.webfirmframework</groupId>
         <artifactId>wffweb</artifactId>
-        <version>2.1.9</version>
+        <version>2.1.10</version>
     </dependency>
 </dependencies>
 ```
@@ -50,5 +50,5 @@ compile 'com.webfirmframework:wffweb:2.1.9'
 
 ### Scala SBT
 ```
-libraryDependencies += "com.webfirmframework" % "wffweb" % "2.1.9"
+libraryDependencies += "com.webfirmframework" % "wffweb" % "2.1.10"
 ```
