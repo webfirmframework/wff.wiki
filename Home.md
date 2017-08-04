@@ -2,7 +2,7 @@
 ###### module : wffweb
 wffweb is one of the modules of webfirmframework, is a light weight java framework which can be run on any [low cost low memory servers](http://www.mochasupport.com/aff/idevaffiliate.php?id=6128&url=240), [read more...](https://webfirmframework.github.io/)
 
-
+#### [Register in wff hub for template reference and more!](http://hub.webfirmframework.com). It's built by wffweb-2.x.x
 #### [check out wffweb-2.x.x main features?](https://www.youtube.com/watch?v=UWoNliHOy6A)
 ##### [check out wffweb-2.x.x sample project](https://github.com/webfirmframework/tomcat-8-wffweb-demo-apps)
 ##### check out this demo app deployed at [https://wffweb.herokuapp.com](https://wffweb.herokuapp.com)
