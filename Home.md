@@ -16,7 +16,7 @@ Html html = new Html(null) {{
 	}};
 }};
 html.setPrependDocType(true);
-System.out.println(html.toHtmlString());
+System.out.println(html.toHtmlString(true));
 ```
 will generate
 ```
