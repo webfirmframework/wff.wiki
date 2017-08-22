@@ -4,7 +4,7 @@ Add the following code in your _pom.xml_ file.
     <dependency>
         <groupId>com.webfirmframework</groupId>
         <artifactId>wffweb</artifactId>
-        <version>2.1.11</version>
+        <version>2.1.12</version>
     </dependency>
 </dependencies>
 ```
