@@ -1,4 +1,8 @@
 ### Released versions :
+* wffweb-2.1.12
+* wffweb-2.1.11
+* wffweb-2.1.10
+* wffweb-2.1.9
 * wffweb-2.1.8 (implementation of [TagRepository concept](https://github.com/webfirmframework/wff/wiki/8.-TagRepository), performance improvements & less memory consumption improvements)
 * wffweb-2.1.7
 * wffweb-2.1.6
