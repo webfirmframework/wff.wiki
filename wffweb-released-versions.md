@@ -1,4 +1,9 @@
 ### Released versions :
+* wffweb-3.0.1
+* wffweb-3.0.0 (requires Java 8 or later)
+* wffweb-2.1.15
+* wffweb-2.1.14
+* wffweb-2.1.13
 * wffweb-2.1.12
 * wffweb-2.1.11
 * wffweb-2.1.10
